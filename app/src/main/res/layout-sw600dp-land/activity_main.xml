@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- タブレット横向き専用：3ペインレイアウト -->
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    tools:context=".MainActivity">
+
+    <!-- 左ペイン: ファイルエクスプローラー -->
+    <FrameLayout
+        android:id="@+id/left_pane"
+        android:layout_width="280dp"
+        android:layout_height="match_parent"
+        android:minWidth="200dp"
+        android:background="?attr/colorSurface">
+        
+        <FrameLayout
+            android:id="@+id/file_explorer_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+    <!-- ドラッグ可能な区切りバー（左-中央） -->
+    <View
+        android:id="@+id/divider_left"
+        android:layout_width="8dp"
+        android:layout_height="match_parent"
+        android:background="@drawable/divider_handle"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="ペインの境界を調整" />
+
+    <!-- 中央ペイン: PDF編集ツール（レスポンシブ） -->
+    <FrameLayout
+        android:id="@+id/center_pane"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:minWidth="300dp"
+        android:background="?attr/colorSurfaceVariant">
+        
+        <FrameLayout
+            android:id="@+id/pdf_tools_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+    <!-- ドラッグ可能な区切りバー（中央-右） -->
+    <View
+        android:id="@+id/divider_right"
+        android:layout_width="8dp"
+        android:layout_height="match_parent"
+        android:background="@drawable/divider_handle"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="ペインの境界を調整" />
+
+    <!-- 右ペイン: ファイルプレビュー（より大きく） -->
+    <FrameLayout
+        android:id="@+id/right_pane"
+        android:layout_width="420dp"
+        android:layout_height="match_parent"
+        android:minWidth="250dp"
+        android:background="?attr/colorSurface">
+        
+        <FrameLayout
+            android:id="@+id/preview_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+</LinearLayout>
