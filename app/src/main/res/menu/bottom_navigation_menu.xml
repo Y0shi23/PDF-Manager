@@ -9,4 +9,9 @@
         android:id="@+id/nav_pdf_tools"
         android:icon="@android:drawable/ic_menu_edit"
         android:title="PDF編集" />
+
+    <item
+        android:id="@+id/nav_coffee_shop"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="@string/nav_coffee_shop" />
 </menu>

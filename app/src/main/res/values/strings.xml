@@ -10,6 +10,34 @@
     <string name="next">Next</string>
     <string name="previous">Previous</string>
 
+    <!-- コーヒーショップ文字列 -->
+    <string name="coffee_shop_name">Aroma Coffee</string>
+    <string name="coffee_shop_tagline">一杯のコーヒーが、あなたの一日を豊かにする</string>
+    <string name="coffee_order_now">今すぐ注文</string>
+    <string name="coffee_announcement">本日のおすすめ：季節限定 桜ラテ ¥550</string>
+    <string name="coffee_menu_title">メニュー</string>
+    <string name="coffee_item_espresso">エスプレッソ</string>
+    <string name="coffee_item_latte">カフェラテ</string>
+    <string name="coffee_item_cappuccino">カプチーノ</string>
+    <string name="coffee_item_iced">アイスコーヒー</string>
+    <string name="coffee_item_cake">ケーキセット</string>
+    <string name="coffee_item_sandwich">サンドイッチ</string>
+    <string name="coffee_about_title">Aroma Coffeeについて</string>
+    <string name="coffee_about_desc">2010年に創業した「Aroma Coffee」は、厳選したシングルオリジンの豆を丁寧に焙煎し、最高の一杯をお届けします。バリスタが一杯一杯心を込めて淹れるコーヒーは、日常の中に特別なひとときをもたらします。居心地の良い空間で、ゆっくりとお寛ぎください。</string>
+    <string name="coffee_hours_title">営業時間</string>
+    <string name="coffee_hours_weekday_label">月曜〜金曜</string>
+    <string name="coffee_hours_weekday">8:00 〜 20:00</string>
+    <string name="coffee_hours_weekend_label">土曜・日曜</string>
+    <string name="coffee_hours_weekend">9:00 〜 21:00</string>
+    <string name="coffee_hours_closed_label">定休日</string>
+    <string name="coffee_hours_closed">毎週水曜日</string>
+    <string name="coffee_access_title">アクセス・お問い合わせ</string>
+    <string name="coffee_address">東京都渋谷区代官山1-2-3\nコーヒービル 1F</string>
+    <string name="coffee_phone">03-1234-5678</string>
+    <string name="coffee_instagram">@aroma_coffee_official</string>
+    <string name="coffee_footer">© 2024 Aroma Coffee. All rights reserved.</string>
+    <string name="nav_coffee_shop">カフェ</string>
+
     <string name="lorem_ipsum">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
         volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus

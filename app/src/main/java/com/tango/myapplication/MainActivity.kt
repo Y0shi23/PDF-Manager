@@ -1,5 +1,6 @@
 package com.tango.myapplication
 
+import com.tango.myapplication.fragment.CoffeeShopFragment
 import com.tango.myapplication.fragment.FileExplorerFragment
 import com.tango.myapplication.fragment.FilePreviewFragment
 import com.tango.myapplication.fragment.PdfToolsFragment
@@ -179,6 +180,12 @@ class MainActivity : AppCompatActivity(), FileSelectionListener {
                 R.id.nav_pdf_tools -> {
                     supportFragmentManager.beginTransaction()
                         .replace(R.id.fragment_container, PdfToolsFragment())
+                        .commit()
+                    true
+                }
+                R.id.nav_coffee_shop -> {
+                    supportFragmentManager.beginTransaction()
+                        .replace(R.id.fragment_container, CoffeeShopFragment())
                         .commit()
                     true
                 }

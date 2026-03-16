@@ -10,4 +10,16 @@
     <color name="accent">#4CAF50</color>
     <color name="folder_color">#FFC107</color>
     <color name="file_color">#757575</color>
+
+    <!-- コーヒーショップのカラー -->
+    <color name="coffee_dark">#3E2723</color>
+    <color name="coffee_medium">#6D4C41</color>
+    <color name="coffee_light">#BCAAA4</color>
+    <color name="coffee_cream">#FFF8E1</color>
+    <color name="coffee_accent">#FFB300</color>
+    <color name="coffee_bg">#FFF3E0</color>
+    <color name="coffee_card">#FFFFFF</color>
+    <color name="coffee_divider">#E0D5CC</color>
+    <color name="coffee_text_secondary">#6D4C41</color>
+    <color name="coffee_footer">#4E342E</color>
 </resources>
